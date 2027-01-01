@@ -75,3 +75,6 @@ Ví dụ: `feat(auth): bo sung placeholder cho form dang nhap (BUG-01)`, `fix(au
 - Báo cáo đầy đủ: [docs/BaoCao_BTL_SQA.md](docs/BaoCao_BTL_SQA.md)
 - Kế hoạch SQA Plan: [docs/SQA_Plan_NhaSachNgoiSaoXanh.md](docs/SQA_Plan_NhaSachNgoiSaoXanh.md)
 - Lịch sử phiên bản: [CHANGELOG.md](CHANGELOG.md)
+
+## 6. Lien ket kho luu tru
+- GitHub Repository: https://github.com/dthuy25/nsx-sqa-git-practice
