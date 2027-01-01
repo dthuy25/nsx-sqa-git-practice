@@ -1,0 +1,30 @@
+# File tam cua he dieu hanh
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File tam cua Microsoft Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.bak
+
+# File cau hinh trinh soan thao / IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# File log va thu muc tam
+*.log
+npm-debug.log*
+yarn-debug.log*
+.env
+.env.local
+
+# Thu muc nen hoac file xuat trung gian
+*.zip
+*.rar
+dist/
+build/
