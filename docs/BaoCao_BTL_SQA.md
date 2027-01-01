@@ -379,9 +379,11 @@ Bản kế hoạch **SQA Plan hoàn chỉnh** gồm đủ 14 mục và 4 phụ l
 - **Tỷ lệ thành công (*Test successful coverage*):** `500 / (500 + 38) =` **92,94%** *(đạt ngưỡng ≥ 90%)*.
 - **Phân bố 38 lỗi:** **15 lỗi mức Cao** (39,47%), **13 lỗi mức Trung bình** (34,21%), **10 lỗi mức Thấp** (26,32%).
 
-`[Cần chèn ảnh: Hình 3.1 - Tổng hợp kết quả kiểm thử tại sheet TestReport trong file NSX_TestCase.xlsx]`
+![Hình 3.1 – Tổng hợp kết quả kiểm thử tại sheet TestReport (NSX_TestCase.xlsx)](images/hinh_3_1_test_report.png)
+*Hình 3.1. Tổng hợp kết quả kiểm thử tại sheet `TestReport` trong file `NSX_TestCase.xlsx`.*
 
-`[Cần chèn ảnh: Hình 3.2 - Danh sách lỗi phát hiện tại sheet BugList trong file NSX_TestCase.xlsx]`
+![Hình 3.2 – Danh sách lỗi phát hiện tại sheet BugList (NSX_TestCase.xlsx)](images/hinh_3_2_bug_list.png)
+*Hình 3.2. Danh sách lỗi phát hiện tại sheet `BugList` trong file `NSX_TestCase.xlsx`.*
 
 ---
 
@@ -395,13 +397,15 @@ Kho mã nguồn được đặt tên gợi nhớ `nsx-sqa-git-practice`, cấu t
 ```bash
 git --version
 git config --global user.name "Do Thi Thuy"
-git config --global user.email "<email-github-cua-ban>"
+git config --global user.email "<email-github-cua-dthuy25>"
 git config --list
 ```
 
-`[Cần chèn ảnh: Hình 4.1 - Kiểm tra phiên bản và cấu hình Git ban đầu (git --version, git config --list)]`
+![Hình 4.1 – Kiểm tra phiên bản và cấu hình Git ban đầu](images/hinh_4_1_git_config.png)
+*Hình 4.1. Kiểm tra phiên bản và cấu hình Git ban đầu (`git --version`, `git config --list`).*
 
-`[Cần chèn ảnh: Hình 4.2 - Cấu trúc cây thư mục dự án trên máy cục bộ và kho GitHub public]`
+![Hình 4.2 – Cấu trúc cây thư mục dự án trên kho GitHub public](images/hinh_4_2_cau_truc_repo.png)
+*Hình 4.2. Cấu trúc cây thư mục dự án trên kho GitHub public (`https://github.com/dthuy25/nsx-sqa-git-practice`).*
 
 ### 4.2. Quy ước đặt tên nhánh, commit message và phiên bản phát hành
 
@@ -439,11 +443,12 @@ git branch -M main
 git add .
 git commit -m "chore: khoi tao baseline du an NSX va bo tai lieu SQA"
 git tag -a v1.0.0 -m "Baseline v1.0.0: Tai lieu Do an 2, TestCase va cau truc chuan"
-git remote add origin https://github.com/<username>/nsx-sqa-git-practice.git
+git remote add origin https://github.com/dthuy25/nsx-sqa-git-practice.git
 git push -u origin main
 git push origin v1.0.0
 ```
-`[Cần chèn ảnh: Hình 4.3 - Khởi tạo kho mã, commit baseline và gắn tag v1.0.0]`
+![Hình 4.3 – Khởi tạo kho mã, commit baseline và gắn tag v1.0.0](images/hinh_4_3_git_init_v1_0_0.png)
+*Hình 4.3. Khởi tạo kho mã, commit baseline và gắn tag `v1.0.0`.*
 
 #### Bước 2: Nhánh `docs/add-sqa-plan` – Bổ sung/cập nhật SQA Plan & biểu mẫu
 ```bash
@@ -475,11 +480,13 @@ git add "src/Nhà sách Ngôi Sao Xanh.html"
 git commit -m "fix(auth): chan dang nhap khi bo trong tai khoan (BUG-06)"
 git push -u origin fix/login-empty-validation
 ```
-`[Cần chèn ảnh: Hình 4.4 - Tạo các nhánh ngắn docs/add-sqa-plan, feature/ui-login-placeholder, fix/login-empty-validation]`
+![Hình 4.4 – Danh sách các nhánh ngắn local và remote](images/hinh_4_4_cac_nhanh_git.png)
+*Hình 4.4. Danh sách các nhánh ngắn local và remote (`git branch -a`).*
 
 Trên GitHub, tạo Pull Request cho từng nhánh → mẫu `.github/PULL_REQUEST_TEMPLATE.md` tự động hiển thị → kiểm tra tab **Files changed**, tích checklist và nhấn **Merge pull request** → xóa nhánh ngắn đã merge.
 
-`[Cần chèn ảnh: Hình 4.5 - Giao diện tạo và tự rà soát Pull Request trên GitHub (kèm checklist PR)]`
+![Hình 4.5 – Giao diện tạo và tự rà soát Pull Request trên GitHub kèm checklist](images/hinh_4_5_pull_request_checklist.png)
+*Hình 4.5. Giao diện tạo và tự rà soát Pull Request trên GitHub (kèm checklist PR).*
 
 #### Bước 5: Mô phỏng tình huống xung đột (Merge Conflict) và quy trình giải quyết
 Để minh họa rõ cách Git phát hiện và xử lý xung đột trên GitHub Flow:
@@ -496,9 +503,14 @@ Trên GitHub, tạo Pull Request cho từng nhánh → mẫu `.github/PULL_REQUE
 4. Mở VS Code, chọn nội dung đúng cuối cùng, xóa sạch 3 dòng marker `<<<<<<<`, `=======`, `>>>>>>>`.
 5. Xác nhận `git status`, `git add <file>`, `git commit -m "fix(ui): giai quyet conflict dong phien ban footer"` và `git push origin main`.
 
-`[Cần chèn ảnh: Hình 4.6 - Tình huống mô phỏng Merge Conflict trên file HTML/Markdown trong VS Code/terminal]`
+![Hình 4.6a – Terminal thông báo Merge Conflict trên CHANGELOG.md](images/hinh_4_6_merge_conflict_CONFLICT.png)
+*Hình 4.6a. Terminal thông báo `CONFLICT (content): Merge conflict in CHANGELOG.md`.*
 
-`[Cần chèn ảnh: Hình 4.7 - Giải quyết conflict thành công, kiểm tra git status sạch và merge vào main]`
+![Hình 4.6b – Dấu xung đột Merge Conflict trong file CHANGELOG.md mở bằng VS Code](images/hinh_4_6_merge_conflict_CHANGELOG.md.png)
+*Hình 4.6b. Tình huống mô phỏng Merge Conflict trên file `CHANGELOG.md` trong VS Code.*
+
+![Hình 4.7 – Giải quyết conflict thành công, kiểm tra git status và push lên main](images/hinh_4_7_resolve_conflict.png)
+*Hình 4.7. Giải quyết conflict thành công, commit và đẩy thay đổi lên nhánh `main`.*
 
 #### Bước 6: Kiểm tra đồ thị nhánh và gắn tag phát hành `v1.1.0`
 ```bash
@@ -506,9 +518,11 @@ git log --graph --oneline --all
 git tag -a v1.1.0 -m "Release v1.1.0: Hoan thanh SQA Plan, templates va thuc hanh GitHub Flow"
 git push origin v1.1.0
 ```
-`[Cần chèn ảnh: Hình 4.8 - Đồ thị lịch sử nhánh (git log --graph --oneline --all)]`
+![Hình 4.8 – Đồ thị lịch sử nhánh Git](images/hinh_4_8_git_log_graph.png)
+*Hình 4.8. Đồ thị lịch sử nhánh (`git log --graph --oneline --all`).*
 
-`[Cần chèn ảnh: Hình 4.9 - Giao diện Tag & Release v1.1.0 trên GitHub]`
+![Hình 4.9 – Giao diện Tag v1.1.0 và v1.0.0 trên GitHub](images/hinh_4_9_release_v1_1_0.png)
+*Hình 4.9. Giao diện Tag `v1.1.0` và `v1.0.0` trên kho GitHub public.*
 
 ### 4.5. Checklist review Pull Request và bộ câu hỏi phản biện
 
@@ -565,7 +579,7 @@ git push origin v1.1.0
 2. Kế hoạch SQA Plan hoàn chỉnh: `docs/SQA_Plan_NhaSachNgoiSaoXanh.md`.
 3. Bộ tài liệu kho mã: `README.md`, `.gitignore`, `CHANGELOG.md`, `.github/`, `templates/`, `checklists/`.
 4. Dữ liệu dự án & kiểm thử: `src/` (giao diện HTML & tài nguyên), `test/NSX_TestCase.xlsx`, `docs/images/`.
-5. Đường dẫn GitHub repository public *(cập nhật URL sau khi đẩy repo)*.
+5. Đường dẫn GitHub repository public: [https://github.com/dthuy25/nsx-sqa-git-practice](https://github.com/dthuy25/nsx-sqa-git-practice).
 
 ---
 
