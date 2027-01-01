@@ -24,4 +24,8 @@ Tài liệu này ghi nhận các thay đổi quan trọng của dự án **Nhà 
 - Hồ sơ Đồ án 2 (`DoAn2_DoThiThuy.docx`, `PhuLuc_DoAn2_DoThiThuy.docx`).
 - Bộ kịch bản kiểm thử và báo cáo lỗi `NSX_TestCase.xlsx` (547 test cases, 38 lỗi).
 
+<<<<<<< HEAD
 Phien ban hien tai: v1.1.0 - A
+=======
+Phien ban hien tai: v1.1.0 - B
+>>>>>>> fix/update-footer-b
