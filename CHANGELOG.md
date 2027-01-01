@@ -23,3 +23,5 @@ Tài liệu này ghi nhận các thay đổi quan trọng của dự án **Nhà 
 - Phiên bản nền (baseline) của sản phẩm web `Nhà sách Ngôi Sao Xanh.html` cùng thư mục tài nguyên `Nhà sách Ngôi Sao Xanh_files/`.
 - Hồ sơ Đồ án 2 (`DoAn2_DoThiThuy.docx`, `PhuLuc_DoAn2_DoThiThuy.docx`).
 - Bộ kịch bản kiểm thử và báo cáo lỗi `NSX_TestCase.xlsx` (547 test cases, 38 lỗi).
+
+Phien ban hien tai: v1.1.0 - A
